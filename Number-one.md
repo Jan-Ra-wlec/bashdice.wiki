@@ -5,11 +5,11 @@ Number 1 on dices
 
 On dices the number One looks like this
 
-###########
-#         #
-#    #    #
-#         #
-###########
++++++++++++++
++           +
++     +     +
++           +
++++++++++++++
 
 Trivia
 - The number 1 follows after 0 (zero)
