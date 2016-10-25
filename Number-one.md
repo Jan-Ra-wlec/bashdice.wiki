@@ -1,7 +1,7 @@
-The Number ##1 (one)[won] is the first number on a dice.
+The Number 1 (one)[won] is the first number on a dice.
 
 
-## Number 1 on dices ### 
+## Number 1 on dices
 
 On dices the number One looks like this
 
